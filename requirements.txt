@@ -62,7 +62,7 @@ httpx==0.28.1
 httpx-sse==0.4.3
 huggingface-hub==0.35.3
 humanfriendly==10.0
-idna==3.11
+idna==3.15
 importlib_metadata==8.7.0
 importlib_resources==6.5.2
 interegular==0.3.3
